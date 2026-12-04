@@ -1,0 +1,17 @@
+├── generate_data.py        # supplied, unmodified
+├── mock_llm.py             # supplied, unmodified
+├── requirements.txt
+├── .gitignore
+├── README.md
+├── features.py             # shared by Part B and copilot.py
+├── part_a_clean.py         # audit + clean + DB + queries
+├── part_b_churn.py
+├── part_c_segments.py
+├── llm_client.py
+├── part_d_classify.py
+├── part_d_extract.py
+├── part_d_rag.py
+├── copilot.py
+├── sql/queries.sql
+├── data/{raw,clean,policies}/ and data/tataplay.db
+└── outputs/
